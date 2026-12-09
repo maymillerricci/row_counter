@@ -481,6 +481,57 @@ a:hover {
   transform: scale(1.05);
 }
 
+.counter-display [role="status"] {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .counter-bump {
+    animation: counter-bump 0.25s ease-out;
+  }
+}
+
+@keyframes counter-bump {
+  40% {
+    transform: scale(1.15);
+  }
+}
+
+.counter-keys {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .counter-keys {
+    display: flex;
+    justify-content: center;
+    gap: var(--font-size-medium);
+    margin-top: 0.9em;
+    color: #999;
+    font-family: var(--font-support);
+    font-size: 0.75rem;
+  }
+
+  .counter-keys span {
+    display: flex;
+    justify-content: center;
+    gap: 0.25em;
+    width: 60px;
+    white-space: nowrap;
+  }
+
+  .counter-keys kbd {
+    flex-shrink: 0;
+    min-width: 1.5em;
+    padding: 0 0.4em;
+    border: 1px solid #ececec;
+    border-radius: 4px;
+    font-family: inherit;
+    line-height: 1.6;
+    text-align: center;
+  }
+}
+
 /* About */
 .about-card {
   max-width: var(--content-width);

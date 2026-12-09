@@ -35,8 +35,8 @@
   <link rel="icon" href="yarn_heart.png" sizes="192x192">
   <link rel="apple-touch-icon" href="yarn_heart.png">
   <meta name="msapplication-TileImage" content="yarn_heart.png">
-  <link rel="stylesheet" href="styles.css?v=20261111-andie5">
-  <script src="counter.js?v=20260812-hygiene" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261208-keys">
+  <script src="counter.js?v=20261208-keys" defer></script>
   <script src="buddy.js?v=20261111-andie2" defer></script>
 </head>
 <body>
@@ -150,13 +150,17 @@
               </div>
               <div class="counter-controls">
               <button class="control-button" type="button" data-action="decrease"
-                      aria-label="Decrease row count" title="Decrease">
+                      aria-label="Decrease row count" title="Decrease (↓)">
                   −
                 </button>
               <button class="control-button" type="button" data-action="increase"
-                      aria-label="Increase row count" title="Increase">
+                      aria-label="Increase row count" title="Increase (Space or ↑)">
                   ＋
                 </button>
+              </div>
+              <div class="counter-keys" aria-hidden="true">
+                <span><kbd>↓</kbd></span>
+                <span><kbd>Space</kbd> <kbd>↑</kbd></span>
               </div>
             </div>
 
@@ -177,13 +181,17 @@
               </div>
               <div class="counter-controls">
               <button class="control-button" type="button" data-action="decrease"
-                      aria-label="Decrease stitch count" title="Decrease">
+                      aria-label="Decrease stitch count" title="Decrease (←)">
                   −
                 </button>
               <button class="control-button" type="button" data-action="increase"
-                      aria-label="Increase stitch count" title="Increase">
+                      aria-label="Increase stitch count" title="Increase (→)">
                   ＋
                 </button>
+              </div>
+              <div class="counter-keys" aria-hidden="true">
+                <span><kbd>←</kbd></span>
+                <span><kbd>→</kbd></span>
               </div>
             </div>
           </div>
