@@ -126,7 +126,7 @@ a:hover {
 
 .site-title {
   margin: 0;
-  padding-bottom: var(--space-small);
+  padding: 0 var(--space-large) var(--space-small);
   color: var(--color-surface);
   font-family: var(--font-heading);
   font-size: var(--font-size-x-large);
