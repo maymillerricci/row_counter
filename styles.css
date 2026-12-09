@@ -5,7 +5,7 @@
  * See LICENSE and README.md for details.
  */
 
-@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600&family=Modak&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito:wght@400;600;700&display=swap");
 
 /* Design tokens */
 :root {
@@ -17,9 +17,8 @@
   --color-heading: #e43aa4;
   --color-text: #4a4a4a;
   --color-border: #f0d6eb;
-  --font-body: Gabarito, system-ui;
-  --font-heading: Modak, system-ui;
-  --font-support: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: Nunito, system-ui, sans-serif;
+  --font-heading: Grandstander, system-ui, sans-serif;
   --font-size-medium: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.455), 1.25rem);
   --font-size-large: clamp(1.75rem, 1.75rem + ((1vw - 0.2rem) * 0.455), 2rem);
   --font-size-x-large: clamp(2rem, 2rem + ((1vw - 0.2rem) * 4.545), 4.5rem);
@@ -47,10 +46,11 @@ h2 {
   color: var(--color-heading);
   font-family: var(--font-heading);
   font-style: normal;
-  font-weight: 400;
+  font-weight: 700;
 }
 
 h1 {
+  font-weight: 800;
   font-size: var(--font-size-x-large);
   line-height: 1.1;
 }
@@ -132,7 +132,7 @@ a:hover {
   font-size: var(--font-size-x-large);
   font-synthesis: none;
   font-style: normal;
-  font-weight: 400;
+  font-weight: 800;
   line-height: 1;
   text-align: center;
 }
@@ -279,7 +279,7 @@ a:hover {
 .stitch-haven-banner p {
   margin: 0;
   color: var(--color-contrast);
-  font-family: var(--font-support);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.5;
 }
@@ -320,7 +320,6 @@ a:hover {
   gap: 2em;
   max-width: var(--content-width);
   margin: 2em auto 0;
-  font-family: sans-serif;
 }
 
 .counter-box {
@@ -455,6 +454,7 @@ a:hover {
   gap: 0.4em;
   margin-bottom: 1em;
   font-size: 2em;
+  font-variant-numeric: tabular-nums;
 }
 
 .counter-controls {
@@ -481,8 +481,13 @@ a:hover {
   transform: scale(1.05);
 }
 
+.counter-label {
+  color: #6b6bbf;
+}
+
 .counter-display [role="status"] {
   display: inline-block;
+  font-weight: 700;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -508,7 +513,7 @@ a:hover {
     gap: var(--font-size-medium);
     margin-top: 0.9em;
     color: #999;
-    font-family: var(--font-support);
+    font-family: var(--font-body);
     font-size: 0.75rem;
   }
 
@@ -540,7 +545,7 @@ a:hover {
   border: 1px solid var(--color-border);
   border-radius: 12px;
   background-color: #fff8fd;
-  font-family: var(--font-support);
+  font-family: var(--font-body);
 }
 
 .about-card h2 {
@@ -683,6 +688,7 @@ a:hover {
   color: var(--color-contrast);
   font-family: var(--font-heading);
   font-size: var(--font-size-large);
+  font-weight: 800;
   text-decoration: none;
 }
 
